@@ -1,0 +1,10 @@
+from dataclasses import dataclass
+
+from dataclasses_json import dataclass_json
+
+
+@dataclass_json
+@dataclass
+class Settings:
+    token: str
+    api_url: str = "https://open.er-api.com/v6/latest/{base}"
