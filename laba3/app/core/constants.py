@@ -1,0 +1,24 @@
+"""Константы приложения."""
+
+APP_NAME = "Unit Converter"
+APP_ORGANIZATION = "IDB-Stankin"
+APP_VERSION = "1.0.0"
+
+DEFAULT_WINDOW_WIDTH = 960
+DEFAULT_WINDOW_HEIGHT = 640
+MIN_WINDOW_WIDTH = 720
+MIN_WINDOW_HEIGHT = 480
+MAX_WINDOW_WIDTH = 1920
+MAX_WINDOW_HEIGHT = 1200
+
+WINDOW_PRESETS = {
+    "Compact": (800, 560),
+    "Standard": (960, 640),
+    "Wide": (1200, 720),
+}
+
+SETTINGS_GROUP_WINDOW = "window"
+SETTINGS_KEY_WIDTH = "width"
+SETTINGS_KEY_HEIGHT = "height"
+SETTINGS_KEY_REMEMBER = "remember_size"
+SETTINGS_KEY_CATEGORY = "last_category"
